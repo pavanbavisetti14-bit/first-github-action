@@ -1,0 +1,10 @@
+name:  first_workflow
+on : workflow_dispatch
+jobs: 
+  first_job:
+    runs-on: ubuntu-slim
+    steps:
+     - name: print hello 
+       run : echo "Hello-World!"
+     - name : bye 
+       run: echo "bye bye!"
